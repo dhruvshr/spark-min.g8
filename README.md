@@ -7,7 +7,7 @@ This is a minimal `g8` template for quickly setting up a Spark project using sbt
 To create a new project from this template, run the following command:
 
 ```bash
-sbt new file:///Users/dhruv/msai/bigdata/spark-min.g8
+sbt new dhruvshr/spark-min.g8
 ```
 
 You will be prompted to enter a name for your new project.
